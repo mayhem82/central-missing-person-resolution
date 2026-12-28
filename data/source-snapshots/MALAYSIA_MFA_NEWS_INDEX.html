@@ -16,7 +16,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700;900&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS v4 via CDN -->
-    <link rel="preload" as="style" href="https://www.kln.gov.my/build/assets/portal-DOCKulab.css" /><link rel="modulepreload" as="script" href="https://www.kln.gov.my/build/assets/portal-CIArnXxI.js" /><link rel="stylesheet" href="https://www.kln.gov.my/build/assets/portal-DOCKulab.css" data-navigate-track="reload" /><script type="module" src="https://www.kln.gov.my/build/assets/portal-CIArnXxI.js" data-navigate-track="reload"></script>    <link rel="stylesheet" href="https://www.kln.gov.my/assets/accessibility-widget/css/a11y-style.css">
+    <link rel="preload" as="style" href="https://www.kln.gov.my/build/assets/portal-D-4hldu7.css" /><link rel="modulepreload" as="script" href="https://www.kln.gov.my/build/assets/portal-CIArnXxI.js" /><link rel="stylesheet" href="https://www.kln.gov.my/build/assets/portal-D-4hldu7.css" data-navigate-track="reload" /><script type="module" src="https://www.kln.gov.my/build/assets/portal-CIArnXxI.js" data-navigate-track="reload"></script>    <link rel="stylesheet" href="https://www.kln.gov.my/assets/accessibility-widget/css/a11y-style.css">
     <link rel="stylesheet" href="https://www.kln.gov.my/assets/chat-embed/css/chat-embed.css">
     </head>
 
@@ -306,191 +306,365 @@
         <!-- Nav links (Uses peer-checked functionality from above checkbox) -->
         <nav class="hidden peer-checked/menu:flex lg:flex flex-col lg:flex-row absolute lg:static top-full left-0 w-full lg:w-auto bg-white lg:bg-transparent shadow-md lg:shadow-none z-[1000]">
             <ul id="main-menu" class="flex flex-col lg:flex-row items-center list-none m-0 p-0 w-full lg:w-auto">
-
                                     
                     <li class="relative w-full lg:w-auto border-b lg:border-none border-[#f0f0f0] lg:after:content-[''] lg:after:absolute lg:after:right-0 lg:after:top-1/2 lg:after:-translate-y-1/2 lg:after:h-[25px] lg:after:border-r-[1.8px] lg:after:border-dashed lg:after:border-[#e57373] lg:after:opacity-50">
+
+                        
+                        <!-- Desktop parent menu and regular mobile links -->
                         <a href="/"
                            title="Home"
-                                                                                 class="block py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 text-[#C8102E]">                            Home
+                                                                                  class="py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 block text-[#C8102E]">
+                                                        Home
+
                                                     </a>
 
                                             </li>
                                     
                     <li class="relative w-full lg:w-auto border-b lg:border-none border-[#f0f0f0] group lg:after:content-[''] lg:after:absolute lg:after:right-0 lg:after:top-1/2 lg:after:-translate-y-1/2 lg:after:h-[25px] lg:after:border-r-[1.8px] lg:after:border-dashed lg:after:border-[#e57373] lg:after:opacity-50">
+
+                                                    <!-- Mobile submenu toggle -->
+                            <input type="checkbox"
+                                   id="submenu-toggle-1"
+                                   class="peer/submenu sr-only lg:hidden">
+
+                            <!-- Mobile parent menu -->
+                            <label for="submenu-toggle-1"
+                                class="flex lg:hidden items-center justify-between cursor-pointer py-[15px] px-[22px] font-medium text-[15px] peer-checked/submenu:text-[#C8102E] peer-checked/submenu:[&>span]:rotate-[225deg] peer-focus-visible/submenu:outline text-[#495057]">
+                                About MFA
+
+                                <span class="inline-block border-solid border-r-[1.5px] border-b-[1.5px] border-current p-[2.5px] ml-1.5 rotate-45 transition-transform duration-300"></span>
+                            </label>
+                        
+                        <!-- Desktop parent menu and regular mobile links -->
                         <a href="#"
                            title="About MFA"
-                                                                                 class="block py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 text-[#495057] hover:text-[#C8102E]">                            About MFA
+                                                                                  class="py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 hidden lg:block text-[#495057] hover:text-[#C8102E]">
+                                                        About MFA
+
                                                             <span class="inline-block border-solid border-r-[1.5px] border-b-[1.5px] border-current p-[2.5px] ml-1.5 rotate-45 relative -top-[2px]"></span>
                                                     </a>
 
-                                                    <ul class="hidden lg:group-hover:block group-focus-within:block absolute lg:top-full left-0 bg-white border border-[#e0e0e0]
-                                           shadow-[0_4px_8px_rgba(0,0,0,0.1)] list-none py-2.5 m-0 min-w-[220px] z-[1001] rounded-[4px]
-                                           before:content-[''] before:absolute before:-top-[10px] before:left-0 before:w-full before:h-[10px] before:bg-transparent">
+                                                    <ul class="hidden
+                       max-lg:peer-checked/submenu:block
+                       lg:group-hover:block
+                       lg:group-focus-within:block
+                       static lg:absolute lg:top-full lg:left-0
+                       w-full lg:w-auto
+                       bg-[#f8f9fa] lg:bg-white
+                       lg:border lg:border-[#e0e0e0]
+                       lg:shadow-[0_4px_8px_rgba(0,0,0,0.1)]
+                       list-none py-2.5 m-0
+                       lg:min-w-[220px] z-[1001] lg:rounded-[4px]
+                       lg:before:content-[''] lg:before:absolute
+                       lg:before:-top-[10px] lg:before:left-0
+                       lg:before:w-full lg:before:h-[10px]
+                       lg:before:bg-transparent">
+
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/history"
                                            title="History"
-                                           splwpk-about-us="splwpk-about-us" timestamp="2026-12-26 21:37:14" splwpk-about-us-timestamp="2026-12-26 21:37:14"                                                                                   >                                            History
+                                           splwpk-about-us="splwpk-about-us" timestamp="2026-12-27 01:44:33" splwpk-about-us-timestamp="2026-12-27 01:44:33"                                           >
+                                                                                        History
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/legal-framework"
                                            title="Legal Framework"
-                                                                                                                              >                                            Legal Framework
+                                                                                      >
+                                                                                        Legal Framework
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/vission-mission"
                                            title="Vision and Mission"
-                                                                                                                              >                                            Vision and Mission
+                                                                                      >
+                                                                                        Vision and Mission
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/role-function"
                                            title="Roles and Functions"
-                                                                                                                              >                                            Roles and Functions
+                                                                                      >
+                                                                                        Roles and Functions
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/strategic-objectives"
                                            title="Strategic Thrusts"
-                                                                                                                              >                                            Strategic Thrusts
+                                                                                      >
+                                                                                        Strategic Thrusts
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/organisational-structure"
                                            title="Organisational Structure"
-                                                                                                                              >                                            Organisational Structure
+                                                                                      >
+                                                                                        Organisational Structure
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/corporate-song"
                                            title="Corporate Song"
-                                                                                                                              >                                            Corporate Song
+                                                                                      >
+                                                                                        Corporate Song
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/minister-deputy-foreign-minister"
                                            title="Minister &amp; Deputy Minister"
-                                                                                                                              >                                            Minister &amp; Deputy Minister
+                                                                                      >
+                                                                                        Minister &amp; Deputy Minister
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/higher-management"
                                            title="Higher Management"
-                                                                                                                              >                                            Higher Management
+                                                                                      >
+                                                                                        Higher Management
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/former-minister"
                                            title="Former Ministers/Deputy Ministers/Secretary Generals"
-                                                                                                                              >                                            Former Ministers/Deputy Ministers/Secretary Generals
+                                                                                      >
+                                                                                        Former Ministers/Deputy Ministers/Secretary Generals
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/chief-digital-officer"
                                            title="Chief Digital Officer"
-                                           splwpk-publicising="splwpk-publicising" timestamp="2026-12-26 21:37:14" splwpk-publicising-timestamp="2026-12-26 21:37:14"                                                                                   >                                            Chief Digital Officer
+                                           splwpk-publicising="splwpk-publicising" timestamp="2026-12-27 01:44:33" splwpk-publicising-timestamp="2026-12-27 01:44:33"                                           >
+                                                                                        Chief Digital Officer
                                         </a>
                                     </li>
-                                                            </ul>
+                                
+                            </ul>
                                             </li>
                                     
                     <li class="relative w-full lg:w-auto border-b lg:border-none border-[#f0f0f0] lg:after:content-[''] lg:after:absolute lg:after:right-0 lg:after:top-1/2 lg:after:-translate-y-1/2 lg:after:h-[25px] lg:after:border-r-[1.8px] lg:after:border-dashed lg:after:border-[#e57373] lg:after:opacity-50">
+
+                        
+                        <!-- Desktop parent menu and regular mobile links -->
                         <a href="https://www.kln.gov.my/web/guest/foreign-policy"
                            title="Malaysia&#039;s Foreign Policy"
-                                                                                 class="block py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 text-[#495057] hover:text-[#C8102E]">                            Malaysia&#039;s Foreign Policy
+                                                                                  class="py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 block text-[#495057] hover:text-[#C8102E]">
+                                                        Malaysia&#039;s Foreign Policy
+
                                                     </a>
 
                                             </li>
                                     
                     <li class="relative w-full lg:w-auto border-b lg:border-none border-[#f0f0f0] group lg:after:content-[''] lg:after:absolute lg:after:right-0 lg:after:top-1/2 lg:after:-translate-y-1/2 lg:after:h-[25px] lg:after:border-r-[1.8px] lg:after:border-dashed lg:after:border-[#e57373] lg:after:opacity-50">
+
+                                                    <!-- Mobile submenu toggle -->
+                            <input type="checkbox"
+                                   id="submenu-toggle-3"
+                                   class="peer/submenu sr-only lg:hidden">
+
+                            <!-- Mobile parent menu -->
+                            <label for="submenu-toggle-3"
+                                class="flex lg:hidden items-center justify-between cursor-pointer py-[15px] px-[22px] font-medium text-[15px] peer-checked/submenu:text-[#C8102E] peer-checked/submenu:[&>span]:rotate-[225deg] peer-focus-visible/submenu:outline text-[#495057]">
+                                Public Diplomacy
+
+                                <span class="inline-block border-solid border-r-[1.5px] border-b-[1.5px] border-current p-[2.5px] ml-1.5 rotate-45 transition-transform duration-300"></span>
+                            </label>
+                        
+                        <!-- Desktop parent menu and regular mobile links -->
                         <a href="#"
                            title="Public Diplomacy"
-                                                                                 class="block py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 text-[#495057] hover:text-[#C8102E]">                            Public Diplomacy
+                                                                                  class="py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 hidden lg:block text-[#495057] hover:text-[#C8102E]">
+                                                        Public Diplomacy
+
                                                             <span class="inline-block border-solid border-r-[1.5px] border-b-[1.5px] border-current p-[2.5px] ml-1.5 rotate-45 relative -top-[2px]"></span>
                                                     </a>
 
-                                                    <ul class="hidden lg:group-hover:block group-focus-within:block absolute lg:top-full left-0 bg-white border border-[#e0e0e0]
-                                           shadow-[0_4px_8px_rgba(0,0,0,0.1)] list-none py-2.5 m-0 min-w-[220px] z-[1001] rounded-[4px]
-                                           before:content-[''] before:absolute before:-top-[10px] before:left-0 before:w-full before:h-[10px] before:bg-transparent">
+                                                    <ul class="hidden
+                       max-lg:peer-checked/submenu:block
+                       lg:group-hover:block
+                       lg:group-focus-within:block
+                       static lg:absolute lg:top-full lg:left-0
+                       w-full lg:w-auto
+                       bg-[#f8f9fa] lg:bg-white
+                       lg:border lg:border-[#e0e0e0]
+                       lg:shadow-[0_4px_8px_rgba(0,0,0,0.1)]
+                       list-none py-2.5 m-0
+                       lg:min-w-[220px] z-[1001] lg:rounded-[4px]
+                       lg:before:content-[''] lg:before:absolute
+                       lg:before:-top-[10px] lg:before:left-0
+                       lg:before:w-full lg:before:h-[10px]
+                       lg:before:bg-transparent">
+
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/press-releases"
                                            title="Press Releases"
-                                                                                                                              >                                            Press Releases
+                                                                                      >
+                                                                                        Press Releases
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/mfa-news"
                                            title="MFA News"
-                                                                                                                              >                                            MFA News
+                                                                                      >
+                                                                                        MFA News
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/speeches-statements"
                                            title="Speeches, Statements &amp; International Documents"
-                                                                                                                              >                                            Speeches, Statements &amp; International Documents
+                                                                                      >
+                                                                                        Speeches, Statements &amp; International Documents
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://www.kln.gov.my/web/guest/publications"
                                            title="Publications"
-                                           splwpk-publication="splwpk-publication"                                                                                   >                                            Publications
+                                           splwpk-publication="splwpk-publication"                                           >
+                                                                                        Publications
                                         </a>
                                     </li>
-                                                            </ul>
+                                
+                            </ul>
                                             </li>
                                     
                     <li class="relative w-full lg:w-auto border-b lg:border-none border-[#f0f0f0] lg:after:content-[''] lg:after:absolute lg:after:right-0 lg:after:top-1/2 lg:after:-translate-y-1/2 lg:after:h-[25px] lg:after:border-r-[1.8px] lg:after:border-dashed lg:after:border-[#e57373] lg:after:opacity-50">
+
+                        
+                        <!-- Desktop parent menu and regular mobile links -->
                         <a href="https://www.kln.gov.my/web/guest/overseas-missions"
                            title="Overseas Missions"
-                                                                                 class="block py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 text-[#495057] hover:text-[#C8102E]">                            Overseas Missions
+                                                                                  class="py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 block text-[#495057] hover:text-[#C8102E]">
+                                                        Overseas Missions
+
                                                     </a>
 
                                             </li>
                                     
                     <li class="relative w-full lg:w-auto border-b lg:border-none border-[#f0f0f0] group">
+
+                                                    <!-- Mobile submenu toggle -->
+                            <input type="checkbox"
+                                   id="submenu-toggle-5"
+                                   class="peer/submenu sr-only lg:hidden">
+
+                            <!-- Mobile parent menu -->
+                            <label for="submenu-toggle-5"
+                                class="flex lg:hidden items-center justify-between cursor-pointer py-[15px] px-[22px] font-medium text-[15px] peer-checked/submenu:text-[#C8102E] peer-checked/submenu:[&>span]:rotate-[225deg] peer-focus-visible/submenu:outline text-[#495057]">
+                                Mobile Apps
+
+                                <span class="inline-block border-solid border-r-[1.5px] border-b-[1.5px] border-current p-[2.5px] ml-1.5 rotate-45 transition-transform duration-300"></span>
+                            </label>
+                        
+                        <!-- Desktop parent menu and regular mobile links -->
                         <a href="#"
                            title="Mobile Apps"
-                                                                                 class="block py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 text-[#495057] hover:text-[#C8102E]">                            Mobile Apps
+                                                                                  class="py-[15px] px-[22px] font-medium text-[15px] no-underline transition-colors duration-300 hidden lg:block text-[#495057] hover:text-[#C8102E]">
+                                                        Mobile Apps
+
                                                             <span class="inline-block border-solid border-r-[1.5px] border-b-[1.5px] border-current p-[2.5px] ml-1.5 rotate-45 relative -top-[2px]"></span>
                                                     </a>
 
-                                                    <ul class="hidden lg:group-hover:block group-focus-within:block absolute lg:top-full left-0 bg-white border border-[#e0e0e0]
-                                           shadow-[0_4px_8px_rgba(0,0,0,0.1)] list-none py-2.5 m-0 min-w-[220px] z-[1001] rounded-[4px]
-                                           before:content-[''] before:absolute before:-top-[10px] before:left-0 before:w-full before:h-[10px] before:bg-transparent">
+                                                    <ul class="hidden
+                       max-lg:peer-checked/submenu:block
+                       lg:group-hover:block
+                       lg:group-focus-within:block
+                       static lg:absolute lg:top-full lg:left-0
+                       w-full lg:w-auto
+                       bg-[#f8f9fa] lg:bg-white
+                       lg:border lg:border-[#e0e0e0]
+                       lg:shadow-[0_4px_8px_rgba(0,0,0,0.1)]
+                       list-none py-2.5 m-0
+                       lg:min-w-[220px] z-[1001] lg:rounded-[4px]
+                       lg:before:content-[''] lg:before:absolute
+                       lg:before:-top-[10px] lg:before:left-0
+                       lg:before:w-full lg:before:h-[10px]
+                       lg:before:bg-transparent">
+
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://gamma.malaysia.gov.my/app-details/927"
                                            title="e-Directory"
-                                           splwpk-mobile-apps="splwpk-mobile-apps"                                            target="_blank"                                         >                                            e-Directory
+                                           splwpk-mobile-apps="splwpk-mobile-apps"                                            target="_blank" >
+                                                                                        e-Directory
                                         </a>
                                     </li>
                                                                     <li>
-                                        <a class="block py-2.5 px-5 text-[#495057] hover:bg-[#f5f5f5] hover:text-[#C8102E] no-underline text-[14px] font-medium whitespace-nowrap"
+                                        <a class="block py-2.5 pl-10 pr-5 lg:px-5
+                                  text-[#495057] hover:bg-[#f5f5f5]
+                                  hover:text-[#C8102E] no-underline
+                                  text-[14px] font-medium lg:whitespace-nowrap"
                                            href="https://gamma.malaysia.gov.my/appdetails/787"
                                            title="e-Konsular"
-                                           splwpk-mobile-apps="splwpk-mobile-apps"                                            target="_blank"                                         >                                            e-Konsular
+                                           splwpk-mobile-apps="splwpk-mobile-apps"                                            target="_blank" >
+                                                                                        e-Konsular
                                         </a>
                                     </li>
-                                                            </ul>
+                                
+                            </ul>
                                             </li>
-                
-            </ul>
+                            </ul>
         </nav>
     </div>
 </div>
@@ -604,6 +778,25 @@
                             1
                         </td>
                         <td class="px-6 py-4 align-top">
+                            <a href="https://www.kln.gov.my/web/guest/post/muktamad-sabah-milik-malaysia-tuntutan-filipina-tidak-berasas-wisma-putra"
+                                target="_blank" rel="noopener noreferrer"                                class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
+                                Muktamad! Sabah milik Malaysia, tuntutan Filipina tidak berasas - Wisma Putra
+                            </a>
+                        </td>
+                        <td class="px-6 py-4 align-top">
+                                                <span class="inline-flex items-center gap-1.5 text-[13px] text-[#6c757d] whitespace-nowrap">
+                                                    <svg class="w-3 h-3 fill-[#C8102E] shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                                        <path d="M128 0c17.7 0 32 14.3 32 32V64H288V32c0-17.7 14.3-32 32-32s32 14.3 32 32V64h48c26.5 0 48 21.5 48 48v48H0V112C0 85.5 21.5 64 48 64H96V32c0-17.7 14.3-32 32-32zM0 192H448V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V192zm64 80v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16zm128 0v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H208c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H352z"/>
+                                                    </svg>
+                                                    27 December 2026
+                                                </span>
+                        </td>
+                    </tr>
+                                    <tr class="border-b border-[#f0f0f0] hover:bg-[#f8f9fa] transition-colors duration-150 group">
+                        <td class="px-6 py-4 text-[13px] text-[#adb5bd] font-medium align-top">
+                            2
+                        </td>
+                        <td class="px-6 py-4 align-top">
                             <a href="https://www.kln.gov.my/web/guest/post/malaysia-reaffirms-its-sovereignty-over-sabah"
                                                               class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
                                 MALAYSIA REAFFIRMS ITS SOVEREIGNTY OVER SABAH
@@ -620,7 +813,7 @@
                     </tr>
                                     <tr class="border-b border-[#f0f0f0] hover:bg-[#f8f9fa] transition-colors duration-150 group">
                         <td class="px-6 py-4 text-[13px] text-[#adb5bd] font-medium align-top">
-                            2
+                            3
                         </td>
                         <td class="px-6 py-4 align-top">
                             <a href="https://www.kln.gov.my/web/guest/post/wisma-putra-recalls-diplomatic-officer-from-kathmandu-to-assist-probe-into-alleged-collusion-over-bms-fees"
@@ -639,7 +832,7 @@
                     </tr>
                                     <tr class="border-b border-[#f0f0f0] hover:bg-[#f8f9fa] transition-colors duration-150 group">
                         <td class="px-6 py-4 text-[13px] text-[#adb5bd] font-medium align-top">
-                            3
+                            4
                         </td>
                         <td class="px-6 py-4 align-top">
                             <a href="https://www.kln.gov.my/web/guest/post/siasatan-dalaman-berhubung-dakwaan-persubahatan-terhadap-pegawai-diplomatik-di-kedutaan-besar-malaysia-di-kathmandu-susulan-pemfailan-kes-mahkamah-di-nepal"
@@ -653,25 +846,6 @@
                                                         <path d="M128 0c17.7 0 32 14.3 32 32V64H288V32c0-17.7 14.3-32 32-32s32 14.3 32 32V64h48c26.5 0 48 21.5 48 48v48H0V112C0 85.5 21.5 64 48 64H96V32c0-17.7 14.3-32 32-32zM0 192H448V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V192zm64 80v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16zm128 0v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H208c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H352z"/>
                                                     </svg>
                                                     17 December 2026
-                                                </span>
-                        </td>
-                    </tr>
-                                    <tr class="border-b border-[#f0f0f0] hover:bg-[#f8f9fa] transition-colors duration-150 group">
-                        <td class="px-6 py-4 text-[13px] text-[#adb5bd] font-medium align-top">
-                            4
-                        </td>
-                        <td class="px-6 py-4 align-top">
-                            <a href="https://www.kln.gov.my/web/guest/post/malaysia-strongly-condemns-israeli-attacks-in-gaza"
-                                                              class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
-                                MALAYSIA STRONGLY CONDEMNS ISRAELI ATTACKS IN GAZA
-                            </a>
-                        </td>
-                        <td class="px-6 py-4 align-top">
-                                                <span class="inline-flex items-center gap-1.5 text-[13px] text-[#6c757d] whitespace-nowrap">
-                                                    <svg class="w-3 h-3 fill-[#C8102E] shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                                                        <path d="M128 0c17.7 0 32 14.3 32 32V64H288V32c0-17.7 14.3-32 32-32s32 14.3 32 32V64h48c26.5 0 48 21.5 48 48v48H0V112C0 85.5 21.5 64 48 64H96V32c0-17.7 14.3-32 32-32zM0 192H448V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V192zm64 80v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16zm128 0v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H208c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H352z"/>
-                                                    </svg>
-                                                    15 December 2026
                                                 </span>
                         </td>
                     </tr>
@@ -699,9 +873,9 @@
                             6
                         </td>
                         <td class="px-6 py-4 align-top">
-                            <a href="https://www.kln.gov.my/web/guest/post/malaysia-condemns-fresh-israeli-attacks-in-gaza-calls-for-international-action"
-                                target="_blank" rel="noopener noreferrer"                                class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
-                                Malaysia condemns fresh Israeli attacks in Gaza, calls for international action
+                            <a href="https://www.kln.gov.my/web/guest/post/malaysia-strongly-condemns-israeli-attacks-in-gaza"
+                                                              class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
+                                MALAYSIA STRONGLY CONDEMNS ISRAELI ATTACKS IN GAZA
                             </a>
                         </td>
                         <td class="px-6 py-4 align-top">
@@ -718,9 +892,9 @@
                             7
                         </td>
                         <td class="px-6 py-4 align-top">
-                            <a href="https://www.kln.gov.my/web/guest/post/malaysia-targets-early-2027-submission-of-overdue-disability-rights-report"
+                            <a href="https://www.kln.gov.my/web/guest/post/malaysia-condemns-fresh-israeli-attacks-in-gaza-calls-for-international-action"
                                 target="_blank" rel="noopener noreferrer"                                class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
-                                Malaysia targets early 2027 submission of overdue disability rights report
+                                Malaysia condemns fresh Israeli attacks in Gaza, calls for international action
                             </a>
                         </td>
                         <td class="px-6 py-4 align-top">
@@ -756,9 +930,9 @@
                             9
                         </td>
                         <td class="px-6 py-4 align-top">
-                            <a href="https://www.kln.gov.my/web/guest/post/chinas-senior-legislator-xiao-jie-to-attend-ecrl-launch"
+                            <a href="https://www.kln.gov.my/web/guest/post/malaysia-targets-early-2027-submission-of-overdue-disability-rights-report"
                                 target="_blank" rel="noopener noreferrer"                                class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
-                                China’s Senior Legislator, Xiao Jie To Attend ECRL Launch
+                                Malaysia targets early 2027 submission of overdue disability rights report
                             </a>
                         </td>
                         <td class="px-6 py-4 align-top">
@@ -766,7 +940,7 @@
                                                     <svg class="w-3 h-3 fill-[#C8102E] shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                                         <path d="M128 0c17.7 0 32 14.3 32 32V64H288V32c0-17.7 14.3-32 32-32s32 14.3 32 32V64h48c26.5 0 48 21.5 48 48v48H0V112C0 85.5 21.5 64 48 64H96V32c0-17.7 14.3-32 32-32zM0 192H448V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V192zm64 80v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16zm128 0v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H208c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H352z"/>
                                                     </svg>
-                                                    11 December 2026
+                                                    15 December 2026
                                                 </span>
                         </td>
                     </tr>
@@ -794,6 +968,25 @@
                             11
                         </td>
                         <td class="px-6 py-4 align-top">
+                            <a href="https://www.kln.gov.my/web/guest/post/chinas-senior-legislator-xiao-jie-to-attend-ecrl-launch"
+                                target="_blank" rel="noopener noreferrer"                                class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
+                                China’s Senior Legislator, Xiao Jie To Attend ECRL Launch
+                            </a>
+                        </td>
+                        <td class="px-6 py-4 align-top">
+                                                <span class="inline-flex items-center gap-1.5 text-[13px] text-[#6c757d] whitespace-nowrap">
+                                                    <svg class="w-3 h-3 fill-[#C8102E] shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                                        <path d="M128 0c17.7 0 32 14.3 32 32V64H288V32c0-17.7 14.3-32 32-32s32 14.3 32 32V64h48c26.5 0 48 21.5 48 48v48H0V112C0 85.5 21.5 64 48 64H96V32c0-17.7 14.3-32 32-32zM0 192H448V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V192zm64 80v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16zm128 0v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H208c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H352z"/>
+                                                    </svg>
+                                                    11 December 2026
+                                                </span>
+                        </td>
+                    </tr>
+                                    <tr class="border-b border-[#f0f0f0] hover:bg-[#f8f9fa] transition-colors duration-150 group">
+                        <td class="px-6 py-4 text-[13px] text-[#adb5bd] font-medium align-top">
+                            12
+                        </td>
+                        <td class="px-6 py-4 align-top">
                             <a href="https://www.kln.gov.my/web/guest/post/president-of-tajikistan-to-witness-three-mou-signing-during-his-visit-to-malaysia"
                                 target="_blank" rel="noopener noreferrer"                                class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
                                 President Of Tajikistan To Witness Three MOU Signing During His Visit To Malaysia
@@ -810,7 +1003,7 @@
                     </tr>
                                     <tr class="border-b border-[#f0f0f0] hover:bg-[#f8f9fa] transition-colors duration-150 group">
                         <td class="px-6 py-4 text-[13px] text-[#adb5bd] font-medium align-top">
-                            12
+                            13
                         </td>
                         <td class="px-6 py-4 align-top">
                             <a href="https://www.kln.gov.my/web/guest/post/official-visit-of-the-president-of-the-republic-of-tajikistan-to-malaysia-10-12-december-2026"
@@ -824,25 +1017,6 @@
                                                         <path d="M128 0c17.7 0 32 14.3 32 32V64H288V32c0-17.7 14.3-32 32-32s32 14.3 32 32V64h48c26.5 0 48 21.5 48 48v48H0V112C0 85.5 21.5 64 48 64H96V32c0-17.7 14.3-32 32-32zM0 192H448V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V192zm64 80v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16zm128 0v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H208c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H352z"/>
                                                     </svg>
                                                     10 December 2026
-                                                </span>
-                        </td>
-                    </tr>
-                                    <tr class="border-b border-[#f0f0f0] hover:bg-[#f8f9fa] transition-colors duration-150 group">
-                        <td class="px-6 py-4 text-[13px] text-[#adb5bd] font-medium align-top">
-                            13
-                        </td>
-                        <td class="px-6 py-4 align-top">
-                            <a href="https://www.kln.gov.my/web/guest/post/anwar-to-make-two-day-official-visit-to-thailand"
-                                target="_blank" rel="noopener noreferrer"                                class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
-                                Anwar to make two-day official visit to Thailand
-                            </a>
-                        </td>
-                        <td class="px-6 py-4 align-top">
-                                                <span class="inline-flex items-center gap-1.5 text-[13px] text-[#6c757d] whitespace-nowrap">
-                                                    <svg class="w-3 h-3 fill-[#C8102E] shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                                                        <path d="M128 0c17.7 0 32 14.3 32 32V64H288V32c0-17.7 14.3-32 32-32s32 14.3 32 32V64h48c26.5 0 48 21.5 48 48v48H0V112C0 85.5 21.5 64 48 64H96V32c0-17.7 14.3-32 32-32zM0 192H448V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V192zm64 80v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16zm128 0v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H208c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H352z"/>
-                                                    </svg>
-                                                    07 December 2026
                                                 </span>
                         </td>
                     </tr>
@@ -870,9 +1044,9 @@
                             15
                         </td>
                         <td class="px-6 py-4 align-top">
-                            <a href="https://www.kln.gov.my/web/guest/post/working-visit-of-the-prime-minister-of-the-republic-of-singapore-to-malaysia-in-conjunction-with-the-13th-malaysia-singapore-leaders-retreat-4-to-5-december-2026"
-                                                              class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
-                                WORKING VISIT OF THE PRIME MINISTER OF THE REPUBLIC OF SINGAPORE TO MALAYSIA IN CONJUNCTION WITH THE 13TH MALAYSIA–SINGAPORE LEADERS’ RETREAT  4 TO 5 DECEMBER 2026
+                            <a href="https://www.kln.gov.my/web/guest/post/anwar-to-make-two-day-official-visit-to-thailand"
+                                target="_blank" rel="noopener noreferrer"                                class="text-[14px] text-[#333] font-medium no-underline hover:text-[#C8102E] transition-colors duration-200 leading-snug group-hover:text-[#032054]">
+                                Anwar to make two-day official visit to Thailand
                             </a>
                         </td>
                         <td class="px-6 py-4 align-top">
@@ -880,7 +1054,7 @@
                                                     <svg class="w-3 h-3 fill-[#C8102E] shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                                         <path d="M128 0c17.7 0 32 14.3 32 32V64H288V32c0-17.7 14.3-32 32-32s32 14.3 32 32V64h48c26.5 0 48 21.5 48 48v48H0V112C0 85.5 21.5 64 48 64H96V32c0-17.7 14.3-32 32-32zM0 192H448V464c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V192zm64 80v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H80c-8.8 0-16 7.2-16 16zm128 0v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H208c-8.8 0-16 7.2-16 16zm144-16c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16V272c0-8.8-7.2-16-16-16H352z"/>
                                                     </svg>
-                                                    03 December 2026
+                                                    07 December 2026
                                                 </span>
                         </td>
                     </tr>
@@ -894,7 +1068,7 @@
     <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
 
         <p class="m-0 text-[13px] text-[#6c757d]">
-            Showing <strong class="text-[#333]">1</strong> – <strong class="text-[#333]">15</strong> of <strong class="text-[#333]">2514</strong> records
+            Showing <strong class="text-[#333]">1</strong> – <strong class="text-[#333]">15</strong> of <strong class="text-[#333]">2515</strong> records
         </p>
 
         <div class="flex items-center gap-1 flex-wrap justify-center">
@@ -1044,7 +1218,7 @@
                                                                                                                     <a href="https://www.kln.gov.my/web/guest/tender-quotation" splwpk-procurement="splwpk-procurement"                                                                                                                              class="text-[#cfd8e3] text-[14px] no-underline hover:text-white transition-colors duration-200">Tender &amp; Quotations</a>
                                                                                                             </li>
                                                                                                     <li>
-                                                                                                                    <a href="https://www.kln.gov.my/web/guest/e-participation-policy" splwpk-online-e-participation="splwpk-online-e-participation" timestamp="2026-12-26 21:37:14" splwpk-online-e-participation-timestamp="2026-12-26 21:37:14"                                                                                                                              class="text-[#cfd8e3] text-[14px] no-underline hover:text-white transition-colors duration-200">e-Participation</a>
+                                                                                                                    <a href="https://www.kln.gov.my/web/guest/e-participation-policy" splwpk-online-e-participation="splwpk-online-e-participation" timestamp="2026-12-27 01:44:33" splwpk-online-e-participation-timestamp="2026-12-27 01:44:33"                                                                                                                              class="text-[#cfd8e3] text-[14px] no-underline hover:text-white transition-colors duration-200">e-Participation</a>
                                                                                                             </li>
                                                                                                     <li>
                                                                                                                     <a href="https://www.kln.gov.my/web/guest/online-application-statistic"                                                                                                                               class="text-[#cfd8e3] text-[14px] no-underline hover:text-white transition-colors duration-200">Statistics of Online Applications</a>
@@ -1058,7 +1232,7 @@
                                                                                                                     <a href="https://www.kln.gov.my/web/guest/strategic-plan"                                                                                                                               class="text-[#cfd8e3] text-[14px] no-underline hover:text-white transition-colors duration-200">Strategic Plan</a>
                                                                                                             </li>
                                                                                                     <li>
-                                                                                                                    <a href="https://www.kln.gov.my/web/guest/client-charter" splwpk-client-charter="splwpk-client-charter" timestamp="2026-12-26 21:37:14" splwpk-client-charter-timestamp="2026-12-26 21:37:14"                                                                                                                              class="text-[#cfd8e3] text-[14px] no-underline hover:text-white transition-colors duration-200">Client Charter</a>
+                                                                                                                    <a href="https://www.kln.gov.my/web/guest/client-charter" splwpk-client-charter="splwpk-client-charter" timestamp="2026-12-27 01:44:33" splwpk-client-charter-timestamp="2026-12-27 01:44:33"                                                                                                                              class="text-[#cfd8e3] text-[14px] no-underline hover:text-white transition-colors duration-200">Client Charter</a>
                                                                                                             </li>
                                                                                                     <li>
                                                                                                                     <a href="https://www.kln.gov.my/web/guest/tabung-amanah"                                                                                                                               class="text-[#cfd8e3] text-[14px] no-underline hover:text-white transition-colors duration-200">Tabung Amanah</a>
@@ -1129,7 +1303,7 @@
             <div>
                 <div class="m-0">Best Viewed: Microsoft Edge, Google Chrome &amp; Mozilla Firefox latest version</div>
                 <div class="m-0 flex gap-2 items-center">
-                    <p>Last Updated: 27 December, 2026 | Total Visitors:</p>
+                    <p>Last Updated: 28 December, 2026 | Total Visitors:</p>
                     <!-- Default Statcounter code for Dev Portal https://v4.portal.kln.test -->
                     <script type="text/javascript">
                         var sc_project=8482502;
