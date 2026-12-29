@@ -1,11 +1,10 @@
 {
   "incident_id": "NEPAL-2026-08-26-FLOOD",
-  "generated_at": "2026-12-29T02:45:50.531Z",
+  "generated_at": "2026-12-29T10:05:35.071Z",
   "complete": false,
-  "blocking_gap_count": 3,
+  "blocking_gap_count": 2,
   "blocking_gap_ids": [
     "SETU_CURRENT",
-    "POLICE_MISSING_CURRENT",
     "MAKWANPUR_BHADRA13_PERSON_LEVEL_EXTRACTED"
   ],
   "counts": {
@@ -24,7 +23,7 @@
         "critical": true,
         "role": "affected-person register",
         "url": "https://setu.ndrrma.gov.np/admin/recordlist.php",
-        "retrieved_at": "2026-12-29T02:39:59.985Z",
+        "retrieved_at": "2026-12-29T10:02:46.955Z",
         "http_status": 0,
         "sha256": null,
         "bytes": 0,
@@ -36,7 +35,7 @@
     },
     {
       "id": "POLICE_MISSING_CURRENT",
-      "pass": false,
+      "pass": true,
       "blocking": true,
       "detail": {
         "snapshot": {
@@ -44,10 +43,10 @@
           "critical": true,
           "role": "missing-person register",
           "url": "https://udb.nepalpolice.gov.np/missing?count=1000&page=1",
-          "retrieved_at": "2026-12-29T02:40:00.042Z",
+          "retrieved_at": "2026-12-29T10:02:47.012Z",
           "http_status": 200,
-          "sha256": "4aedf401e8065f287966b2bb896ae6a77c707a993f23895c5a1246dc473c617b",
-          "bytes": 102618,
+          "sha256": "edcd3f90f51c20bf424f3524852924c4050cc24a5c6c34c16cdda4277dad1e2e",
+          "bytes": 102751,
           "changed": true,
           "error": null,
           "transport": "curl-insecure-fallback",
@@ -56,7 +55,7 @@
           "page_failures": []
         },
         "records": 1,
-        "stale": true
+        "stale": false
       }
     },
     {
@@ -69,9 +68,9 @@
           "critical": true,
           "role": "found-person register",
           "url": "https://udb.nepalpolice.gov.np/found?count=1000&page=1",
-          "retrieved_at": "2026-12-29T02:40:00.043Z",
+          "retrieved_at": "2026-12-29T10:02:47.014Z",
           "http_status": 200,
-          "sha256": "f8f0f124a476ebf0296b500bc8a510109fa75383436dca29fa8e1ba6296c9b95",
+          "sha256": "f73b894be6fe85cea672cda829780ec09282d36876aea216026e8b34a260add1",
           "bytes": 94351,
           "changed": true,
           "error": null,
@@ -94,9 +93,9 @@
           "critical": true,
           "role": "disaster unidentified-body register",
           "url": "https://udb.nepalpolice.gov.np/disaster?count=1000&page=1",
-          "retrieved_at": "2026-12-29T02:40:00.044Z",
+          "retrieved_at": "2026-12-29T10:02:47.015Z",
           "http_status": 200,
-          "sha256": "08e01c3d5b04632b03c0285fa5f7b952e10cdc5c142ac0b8f1cb07405d7bb6cc",
+          "sha256": "61bb03d05284119d7a9688d8a33bb2e8deae6eb49a9876568d1fb6ae8dffa0b7",
           "bytes": 165462,
           "changed": true,
           "error": null,
